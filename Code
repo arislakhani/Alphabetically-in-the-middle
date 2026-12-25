@@ -1,0 +1,11 @@
+first = input("1st letter: ")
+second = input("2nd letter: ")
+third = input("3rd letter: ")
+
+if "Z" >= first and "Z" >= second and "Z" >= third or "z" >= first and "z" >= second and "z" >= third:
+    if first > second and first < third or first < second and first > third:
+        print(f"The letter in the middle is {first}")
+    elif second > first and second < third or second < first and second > third:
+        print(f"The letter in the middle is {second}")
+    elif third > first and third < second or third < first and third > second:
+        print(f"The letter in the middle is {third}")
